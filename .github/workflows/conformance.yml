@@ -1,0 +1,14 @@
+name: Delivery conformance reference
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  reference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: git rev-parse HEAD HEAD^{tree}
+      - run: python3 conformance/run_delivery.py
