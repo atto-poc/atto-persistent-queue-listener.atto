@@ -16,3 +16,4 @@ jobs:
       - run: node model/retry.mjs
       - run: node model/usage.mjs
       - run: node model/retry-conformance.mjs
+      - run: node model/reservation-conformance.mjs
