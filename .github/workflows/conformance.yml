@@ -21,3 +21,4 @@ jobs:
       - run: node model/shared-dispatch.mjs
       - run: node model/shared-scheduler.mjs
       - run: node model/receipt-conformance.mjs
+      - run: node model/destination-conformance.mjs
