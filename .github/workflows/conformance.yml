@@ -25,3 +25,4 @@ jobs:
       - run: node model/sequence-admission.mjs
       - run: node model/retirement-grant.mjs
       - run: node model/retirement-ack.mjs
+      - run: node model/retirement-window.mjs
