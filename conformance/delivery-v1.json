@@ -263,6 +263,75 @@
           true
         ]
       ]
+    },
+    {
+      "name": "invalid_time_and_duration",
+      "steps": [
+        [
+          "admit",
+          "q",
+          "x",
+          true
+        ],
+        [
+          "claim",
+          "q",
+          -1,
+          1,
+          null
+        ],
+        [
+          "claim",
+          "q",
+          0,
+          0,
+          null
+        ],
+        [
+          "claim",
+          "q",
+          0,
+          -1,
+          null
+        ],
+        [
+          "claim",
+          "q",
+          0,
+          2,
+          1
+        ],
+        [
+          "renew",
+          "q",
+          0,
+          1,
+          10,
+          false
+        ],
+        [
+          "renew",
+          "q",
+          1,
+          1,
+          0,
+          false
+        ],
+        [
+          "complete",
+          "q",
+          1,
+          -1,
+          false
+        ],
+        [
+          "complete",
+          "q",
+          1,
+          1,
+          true
+        ]
+      ]
     }
   ],
   "backend_targets": [
