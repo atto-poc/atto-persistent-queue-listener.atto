@@ -27,3 +27,4 @@ jobs:
       - run: node model/retirement-ack.mjs
       - run: node model/retirement-window.mjs
       - run: node model/checkpoint.mjs
+      - run: node model/checkpoint-open-gate.mjs
