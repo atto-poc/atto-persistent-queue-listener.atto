@@ -15,3 +15,4 @@ jobs:
       - run: node model/verify.mjs
       - run: node model/retry.mjs
       - run: node model/usage.mjs
+      - run: node model/retry-conformance.mjs
