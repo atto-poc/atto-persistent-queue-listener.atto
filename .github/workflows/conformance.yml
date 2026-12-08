@@ -14,3 +14,4 @@ jobs:
       - run: python3 conformance/run_delivery.py
       - run: node model/verify.mjs
       - run: node model/retry.mjs
+      - run: node model/usage.mjs
