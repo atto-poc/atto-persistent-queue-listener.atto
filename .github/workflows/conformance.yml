@@ -18,3 +18,4 @@ jobs:
       - run: node model/retry-conformance.mjs
       - run: node model/reservation-conformance.mjs
       - run: node model/count-reservation.mjs
+      - run: node model/shared-dispatch.mjs
