@@ -23,3 +23,4 @@ jobs:
       - run: node model/receipt-conformance.mjs
       - run: node model/destination-conformance.mjs
       - run: node model/sequence-admission.mjs
+      - run: node model/retirement-grant.mjs
