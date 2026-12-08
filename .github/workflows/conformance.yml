@@ -19,3 +19,4 @@ jobs:
       - run: node model/reservation-conformance.mjs
       - run: node model/count-reservation.mjs
       - run: node model/shared-dispatch.mjs
+      - run: node model/shared-scheduler.mjs
