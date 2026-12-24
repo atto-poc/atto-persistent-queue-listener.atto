@@ -18,3 +18,14 @@ jobs:
       - run: node model/retry-conformance.mjs
       - run: node model/reservation-conformance.mjs
       - run: node model/count-reservation.mjs
+      - run: node model/shared-dispatch.mjs
+      - run: node model/shared-scheduler.mjs
+      - run: node model/receipt-conformance.mjs
+      - run: node model/destination-conformance.mjs
+      - run: node model/sequence-admission.mjs
+      - run: node model/retirement-grant.mjs
+      - run: node model/retirement-ack.mjs
+      - run: node model/retirement-window.mjs
+      - run: node model/checkpoint.mjs
+      - run: node model/checkpoint-open-gate.mjs
+      - run: node model/anchor-publication.mjs
