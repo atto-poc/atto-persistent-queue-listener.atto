@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "scope": "Abstract startup gate; valid denotes authentic nonregressing separately trusted checkpoint. Missing means existing schema without singleton, absent means preactivation schema. Invalid checked open must not activate or alter state. Freshness and backup rollback outside contract.",
+  "backend_targets": [
+    "java",
+    "rs",
+    "llvm",
+    "net",
+    "cranelift",
+    "wasm",
+    "js",
+    "forge",
+    "wasmtime"
+  ],
+  "traces": [
+    {
+      "initial": "absent",
+      "steps": [
+        [
+          "unchecked",
+          true,
+          0
+        ],
+        [
+          "invalid",
+          false,
+          0
+        ],
+        [
+          "valid",
+          true,
+          1
+        ],
+        [
+          "unchecked",
+          false,
+          1
+        ],
+        [
+          "invalid",
+          false,
+          1
+        ],
+        [
+          "valid",
+          true,
+          1
+        ]
+      ]
+    },
+    {
+      "initial": "absent",
+      "steps": [
+        [
+          "invalid",
+          false,
+          "absent"
+        ],
+        [
+          "valid",
+          true,
+          1
+        ],
+        [
+          "unchecked",
+          false,
+          1
+        ]
+      ]
+    },
+    {
+      "initial": "missing",
+      "steps": [
+        [
+          "unchecked",
+          false,
+          "missing"
+        ],
+        [
+          "valid",
+          false,
+          "missing"
+        ],
+        [
+          "invalid",
+          false,
+          "missing"
+        ]
+      ]
+    },
+    {
+      "initial": 1,
+      "steps": [
+        [
+          "unchecked",
+          false,
+          1
+        ],
+        [
+          "valid",
+          true,
+          1
+        ],
+        [
+          "invalid",
+          false,
+          1
+        ]
+      ]
+    }
+  ]
+}
