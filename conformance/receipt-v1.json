@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "scope": "Known-answer authentication encoding only. Synthetic test key, never for deployment. Positive i64 epoch/fence, length in UTF-8 bytes; source/destination fixed 32-byte IDs; frame domain NUL terminated.",
+  "backend_targets": [
+    "java",
+    "rs",
+    "llvm",
+    "net",
+    "cranelift",
+    "wasm",
+    "js",
+    "forge",
+    "wasmtime"
+  ],
+  "secret": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+  "source": "5353535353535353535353535353535353535353535353535353535353535353",
+  "destination": "4444444444444444444444444444444444444444444444444444444444444444",
+  "vectors": [
+    {
+      "key": "plain",
+      "epoch": "8",
+      "fence": "1",
+      "payload": "",
+      "tag": "65ebb3e39ec6539f1b9da774c14857d502f287eae98d5294e9d6755cfd9e7494"
+    },
+    {
+      "key": "é\u0000😀",
+      "epoch": "8",
+      "fence": "2",
+      "payload": "00ff",
+      "tag": "bb58f3c54affe57ba3c8a988f3aa0493800156cea3ad4efa42de71c852a7f5fb"
+    },
+    {
+      "key": "q",
+      "epoch": "8",
+      "fence": "9223372036854775807",
+      "payload": "7061796c6f6164",
+      "tag": "69fc4021bc7b709ecc73f36395ffffa3c327105400f4ade171a58355e21df06f"
+    },
+    {
+      "key": "",
+      "epoch": "1",
+      "fence": "1",
+      "payload": "78",
+      "tag": "1976a36b73dd4f18fecd20c3feae472bdef6a6b60055b529507aea0397cdbc52"
+    },
+    {
+      "key": "long",
+      "epoch": "9223372036854775807",
+      "fence": "9223372036854775807",
+      "payload": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff",
+      "tag": "0df826d3c78ff0e1f660e4d301b31e79ddac00c9388f58f8be89439ad307d767"
+    }
+  ]
+}

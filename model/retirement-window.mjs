@@ -1,0 +1,4 @@
+import {readFileSync} from "node:fs";
+function verify(ts){const M=9223372036854775807n;let checks=0;for(const t of ts){let [h,r,a]=t.initial.map(BigInt);for(const [op,num,auth,want] of t.steps){let got,expected;if(op==="state"){got=[h,r,a].map(String);expected=num}else{let n=BigInt(num);if(op==="retire"){expected=auth;got=n>0n&&n<=M&&n>=r&&n<=h&&n-r<=256n&&(n===r||n-a<=256n);if(got)r=n}else{expected=want;got=auth&&n>0n&&n<=M&&n<=r;if(got&&n>a)a=n}}if(JSON.stringify(got)!==JSON.stringify(expected))throw Error(JSON.stringify({trace:t.name,op,num,got,expected}));if(a<0n||a>r||r>h)throw Error("watermark invariant");checks++}}return checks}
+const f=JSON.parse(readFileSync(new URL("../conformance/retirement-window-v1.json",import.meta.url),"utf8"));
+console.log(verify(f.traces)+" retirement window checks passed");

@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "scope": "Authenticated lower-bound checkpoint wire format; external freshness required. Synthetic public test key only. Source fields admitted, retired, acknowledged, tick; destination field applied floor. Positive or zero signed i64 big endian.",
+  "backend_targets": [
+    "java",
+    "rs",
+    "llvm",
+    "net",
+    "cranelift",
+    "wasm",
+    "js",
+    "forge",
+    "wasmtime"
+  ],
+  "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+  "source": "5353535353535353535353535353535353535353535353535353535353535353",
+  "destination": "4444444444444444444444444444444444444444444444444444444444444444",
+  "vectors": [
+    {
+      "role": "source",
+      "values": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "tag": "0823d2042267ae470787460dbf834d7c1c5dc757c6204a6b7409c956bfb735ab"
+    },
+    {
+      "role": "source",
+      "values": [
+        "10",
+        "8",
+        "7",
+        "99"
+      ],
+      "tag": "0ab2b6a66f58d9660af72acc7b8a5c0ce8915a6d68907617b88dfe61e1f3c279"
+    },
+    {
+      "role": "source",
+      "values": [
+        "9223372036854775807",
+        "9223372036854775807",
+        "9223372036854775807",
+        "9223372036854775807"
+      ],
+      "tag": "5b3d0e35165974a14e7c1b9cbd24a2ec20712725ba0c33a805a5bd71e2ac4f23"
+    },
+    {
+      "role": "destination",
+      "values": [
+        "0"
+      ],
+      "tag": "b88f5ef3517248e63caf9b5b4608641969932e6f72822cf1bcf967656789e38a"
+    },
+    {
+      "role": "destination",
+      "values": [
+        "9223372036854775807"
+      ],
+      "tag": "5f246f05e3857843e3f3ddfca68165071c3cb9d264c55106e1de065f72f145aa"
+    }
+  ]
+}
