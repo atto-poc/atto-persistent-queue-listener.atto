@@ -1,0 +1,3 @@
+# Executable reference model
+
+Run `node model/verify.mjs` using Node 20+. It checks the shared delivery traces against an in-memory lease model, and exhaustively explores an abstract three-message, two-slot durable handoff model with volatile staging, committed admission, broker acknowledgement, terminal dedup tombstones and crash. Early-ack and capacity mutants must violate invariants. This is a finite specification check, not SQLite crash testing or Atto backend execution. The numeric lease model is limited to JS safe integers; full i64 conformance requires explicit integer encoding. No tombstone eviction is modeled; safe reclamation requires a separate broker replay contract.

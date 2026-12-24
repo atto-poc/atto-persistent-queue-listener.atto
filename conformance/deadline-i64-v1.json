@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "encoding": "signed decimal strings; null means rejected",
+  "operation": "checked positive delay plus nonnegative coordinator time",
+  "backend_targets": [
+    "java",
+    "rs",
+    "llvm",
+    "net",
+    "cranelift",
+    "wasm",
+    "js",
+    "forge",
+    "wasmtime"
+  ],
+  "vectors": [
+    [
+      "0",
+      "1",
+      "1"
+    ],
+    [
+      "9223372036854775806",
+      "1",
+      "9223372036854775807"
+    ],
+    [
+      "9223372036854775807",
+      "1",
+      null
+    ],
+    [
+      "-1",
+      "1",
+      null
+    ],
+    [
+      "1",
+      "0",
+      null
+    ],
+    [
+      "1",
+      "-1",
+      null
+    ],
+    [
+      "0",
+      "9223372036854775807",
+      "9223372036854775807"
+    ],
+    [
+      "1",
+      "9223372036854775807",
+      null
+    ]
+  ]
+}

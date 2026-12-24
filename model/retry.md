@@ -1,0 +1,3 @@
+# Retry and dead-letter safety specification
+
+Run `node model/retry.mjs`. Bounded single-message durable-state exploration, clock 0..7, attempt cap 2, delay equal to attempt number, two-tick lease, bounded renewal. Checks retry eligibility, epoch/attempt equality, terminal immutability and DLQ durable-before-ack. Crash/reopen is abstract identity; no actual I/O, concurrency, liveness or jitter proof. Four mutation controls must fail. `conformance/deadline-i64-v1.json` uses decimal strings to preserve signed i64 exactness across all nine backends; BigInt reference checked, compiler guests pending.
