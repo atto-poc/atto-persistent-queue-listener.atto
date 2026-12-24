@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "domain": "atto.listener.dlq.retire.ack.v1",
+  "scope": "Synthetic known-answer key only. Domain plus NUL, fixed 32-byte source and destination IDs, positive i64 floor big endian. Acknowledgement is not a grant.",
+  "backend_targets": [
+    "java",
+    "rs",
+    "llvm",
+    "net",
+    "cranelift",
+    "wasm",
+    "js",
+    "forge",
+    "wasmtime"
+  ],
+  "secret": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+  "source": "5353535353535353535353535353535353535353535353535353535353535353",
+  "destination": "4444444444444444444444444444444444444444444444444444444444444444",
+  "vectors": [
+    {
+      "floor": "1",
+      "tag": "02960f2b15aa48aea52c40452c7760f276dc4a53e66eaa4cf53ca790e496a2a3"
+    },
+    {
+      "floor": "2",
+      "tag": "a52eb70b84d39d2599a524660a32e5d6876a4e0410401bf26e2c8fbdf4a335aa"
+    },
+    {
+      "floor": "9223372036854775807",
+      "tag": "5e582607f09d3fb7067dc95d47a27a18e769416356d2931e0f38b121a60db3ec"
+    }
+  ]
+}
